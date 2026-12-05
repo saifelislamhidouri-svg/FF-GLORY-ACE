@@ -10,8 +10,8 @@ administrator generates redeem codes that grant bot slots to users.
 |------|-------|
 | Brand | **ACE** |
 | Telegram contact | [@ace_vvxx](https://t.me/ace_vvxx) |
-| Admin code / password | `ace33321` |
-| Bot nickname prefix | `ACE` |
+| Admin code / password |  |
+| Bot nickname prefix |  |
 | Squad/account file prefix | `ACE_*.json` |
 
 ## Code / Credit System
